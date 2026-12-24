@@ -13,7 +13,7 @@ Implementation of incompressible 2D lid driven cavity in Python and pyOpenCL.  T
 * Depending on the devices on your computer, you might need to play with the device/platform selection.  If you just have one OpenCL device, this should work correctly out of the box.
 
 ## Dependencies
-Install dependencies with `pip install requirements.txt`
+Install dependencies with `pip install -r requirements.txt`
 * Python 3 and standard libraries
 * pyopencl
 * matplotlib
